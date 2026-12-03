@@ -1,0 +1,1087 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 6
+/Kids [ 4 0 R 16 0 R 19 0 R 21 0 R 23 0 R 27 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 7 0 R
+/F1-1 8 0 R
+/F2 9 0 R
+/F3 10 0 R
+/F4 11 0 R
+>>
+/XObject <<
+/fzFrm0 12 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 6439
+>>
+stream
+q
+q
+q
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 48.51969 773.2047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 19 Tf 23 TL 148.2946 0 Td (PROJECT PROPOSAL) Tj T* -148.2946 0 Td ET
+Q
+Q
+q
+1 0 0 1 48.51969 744.2047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 19 Tf 23 TL 28.49011 0 Td (PERSONAL EXPENSE AND BUDGET ANALYZER) Tj T* -28.49011 0 Td ET
+Q
+Q
+q
+1 0 0 1 48.51969 724.2047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 10 Tf 14 TL 54.85811 0 Td (A Python-Based Personal Expense Tracking, Budgeting and Spending Analysis System) Tj T* -54.85811 0 Td ET
+Q
+Q
+q
+1 0 0 1 48.51969 706.2047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 10 Tf 14 TL 111.3131 0 Td (2026CSAE100: Computational Thinking and Programming) Tj T* -111.3131 0 Td ET
+Q
+Q
+q
+1 0 0 1 48.51969 688.2047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 10 Tf 14 TL 171.5881 0 Td (Semester ODD Semester 2026\22627) Tj T* -171.5881 0 Td ET
+Q
+Q
+q
+1 0 0 1 48.51969 670.2047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 10 Tf 14 TL 212.7031 0 Td (Batch 78 and 79) Tj T* -212.7031 0 Td ET
+Q
+Q
+q
+1 0 0 1 48.51969 652.2047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 10 Tf 14 TL 208.8131 0 Td (Section 39 and 40) Tj T* -208.8131 0 Td ET
+Q
+Q
+q
+1 0 0 1 48.51969 634.2047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 10 Tf 14 TL 153.8031 0 Td (Project Type: Computational Group Project) Tj T* -153.8031 0 Td ET
+Q
+Q
+q
+1 0 0 1 48.51969 615.0047 cm
+q
+BT 1 0 0 1 0 4 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Team Members  ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (  Enrolment Numbers) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 595.8047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (____________________________________________________________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 576.6047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (____________________________________________________________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 557.4047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (____________________________________________________________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 538.2047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (____________________________________________________________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 513.2047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (1\). Project Overview) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 441.2047 cm
+q
+BT 1 0 0 1 0 56.8 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Project concept:) Tj /F1 9.2 Tf ( The proposed project is a Personal Expense and Budget Analyzer that helps users record daily) Tj T* -0.026814 Tw (expenses, categorize spending, compare actual expenses with planned budgets, calculate savings, and identify categories) Tj T* 0 Tw (where spending is higher than expected. The system is designed around a common financial management problem:) Tj T* (people often know how much money they have spent but cannot easily understand where it went or whether they are) Tj T* (staying within their budget.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 395.6047 cm
+q
+BT 1 0 0 1 0 30.4 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Primary implementation approach:) Tj /F1 9.2 Tf ( The computational core is implemented in Python using functions, conditional logic,) Tj T* (loops, input validation, and suitable data structures such as dictionaries and lists. A command-line menu provides the first) Tj T* (user interface, while a simple web interface may be developed later as a presentation layer.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 370.6047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (1. Problem Identification) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 325.0047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 30.4 Tm /F1 9.2 Tf 13.2 TL (Personal expenses occur across many categories such as food, transport, education, entertainment, shopping, bills, and) Tj T* (miscellaneous spending. When expenses are recorded without proper categorization, it becomes difficult to determine) Tj T* (which areas consume the largest portion of the available money.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 279.4047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 30.4 Tm /F1 9.2 Tf 13.2 TL (Budget planning also becomes difficult because users may have a fixed monthly income and different spending limits for) Tj T* (each category. A useful system therefore needs to work with individual transactions, category budgets, monthly totals,) Tj T* (remaining budget, and savings rather than simply displaying a single expense total.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 254.4047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (2. Problem Statement) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 208.8047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 30.4 Tm /F1 9.2 Tf 13.2 TL (Users need a simple and reliable computational tool that can record personal expenses, organize them into categories,) Tj T* (calculate total and category-wise spending, compare spending with a planned budget, determine remaining money and) Tj T* (savings, identify budget overruns, and provide a summary that helps users understand their spending pattern.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 183.8047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (3. Objectives) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 164.6047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Record individual expenses with amount, category, date, and description.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 145.4047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Calculate total expenses for a selected period.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 126.2047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Calculate category-wise spending.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 107.0047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Set monthly or weekly budgets for different expense categories.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 87.80472 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Compare actual spending with the planned budget.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 68.60472 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Calculate remaining budget and total savings.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 49.40472 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Identify categories where spending exceeds the assigned budget.) Tj T* ET
+Q
+Q
+ 
+
+
+Q
+
+ q /fzFrm0 Do Q 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+245 646 105 38 re
+f*
+0 0 0 rg
+BT
+/F1-0 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 264.8643 677 Tm
+(Batch 33 and 34) Tj
+T*
+ET
+BT
+1 0 0 1 261.3633 659 Tm
+(Section 33 and 34) Tj
+T*
+ET
+Q
+
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-1 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+245 666 105 18 re
+f*
+Q
+
+
+endstream
+endobj
+6 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+>>
+endobj
+10 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /ZapfDingbats
+/Name /F3
+>>
+endobj
+11 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Symbol
+/Name /F4
+>>
+endobj
+12 0 obj
+<<
+/Type /XObject
+/Subtype /Form
+/BBox [ 0 0 595.2756 841.8898 ]
+/Matrix [ 1 0 0 1 0 0 ]
+/Resources <<
+/XObject <<
+/fullpage 13 0 R
+>>
+>>
+/Length 12
+>>
+stream
+/fullpage Do
+endstream
+endobj
+13 0 obj
+<<
+/Type /XObject
+/Subtype /Form
+/BBox [ 0 0 595.2756 841.8898 ]
+/Matrix [ 1 0 0 1 0 0 ]
+/Resources <<
+/Font 14 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Filter /FlateDecode
+/Length 246
+>>
+stream
+x⁄}êMOÉ@ÜÔ¸ä˜®=¨˚âÀq™b¬é5=cEìˆÄçøﬂÖ
+ç%ìÃavû˜…é %∫˛∂nWwBÇ6öi–#2ä¬(T˚Ì†å“Ã⁄ƒBI+—æc≥àxóv˙ÀLó¬ôÏS¬ÉËÖ⁄"ÊÍêB[\¨Î}S∑˚´˙ÛªŸ’?ó†/–‚¡>·ºåo}ˆ"ïTˇAd¨eÒ , WÆDï•È˙ºd¬ôÃHÆ”G¿Q˛Z<¿ª2Õ|>£ôP√_í‰º∆X&èGs>á/ ˚9√¯ª÷åA+∆†z~*ï[Œ∆˚ÅTöè DøwEÜÄ
+endstream
+endobj
+14 0 obj
+<<
+/F1 15 0 R
+>>
+endobj
+15 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+>>
+endobj
+16 0 obj
+<<
+/Type /Page
+/Contents 17 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 18 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Parent 2 0 R
+>>
+endobj
+17 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 1151
+>>
+stream
+Gatm;95iiM%)2I;n2Raf>e^ola-jb+\nHZ_,^Z!g,:g42[cE_7FL/`2.60uo0PFI"&A[g'(-ds(5LLFFoZR/p%0.KZE:YB./;NU6Z8*k;HO$1P=+=RgVj6@)=_@?,L2(!>Bj+R0*^*9sA)1J=%bYDlH@>9%f#bR7iVr<(h2eY;i"Pg#lHsXV*J]bm`hgY?KA(s>9FVuc8@JS1!sT:K8`%AY0A-9d+T4U@T>=\GaZ9d[K2r6)E'Q*d)#G1=,@h0o)@"\]fIQ>4:PS0H84Ai/Y<^5[#N5hcIi8e2P&[d@Kp((%![/X+/>a]QUG[^cFasZ7mT(e^graEJSZs*dHnhA'>YEGNVNp<ZIB0`Zh-dDEJA#XcFC-q=pYH@ZTk%jS[;%Q/"'H-(4j0$O.NPuN#D8e&$[JpZ_2'-$E3u1!mL4[>*;)2"1`>*AguAU^NHJ;T>6@!MGCYlW"7`LEM*1M_9RmYS3gT$VPhN00cI!q^ciQQ@XopTJ>^iO1bi,nnR=7qZ7rHb<4Ye&[GI7p7Ro>;nZtk`19OPcfa9-7CYM1Igji'jScH4B&A1*"6anht[=,$:']ldR*<egatf9'YDq&_)%.OnmCQ*ckpX#.po8;P_U=oB!!N,nB%mpFCt!7T+PI8rsI2SE+Vip7XK)*]aFKF>^%dO`RmGcE='^h9WjJ9Fl?E]^0E`:bsI/Bj13i8VP[REU7>Eh^o?nO+s&R/]Sr8]:(F5Tu\[TA4p+!bf&&/oL/Df$,0$Q?=':`)H.?7:/iR\sDG/e9JB[Af\;-s"uma^Q&f;bClKQr'Rr(iZW05>cqPjK^WW5*?*AFF2&IQr\qaeNU0C,X"7Stoo`A=n=Y^PY*FI(m%ep*7[MdXZ8B:1*'6I!I%J/VLH<NDU95^+ia,42olG%2dY'oaB8s9ehuoaPer`u'@3/TclCj>Wd[GclG_Ue90l.COQ??`WS6M<A2#B/+Qp*3%=g=k=3H><-UeG8U)s&<k"Q"r8:a]I0@Gd8`\e0c'dm*p_nhg2!JN(I3PuEV>>T"?Hc8A;A7a2H19u[_!3fGk/p.H+u_U_JldH4!W/+,"k.3:O#!Eeo8*m*=.gl+W1ET$>'H[g82BsYAG*=oYg>)`1"dqqk;GB#aZ=$&]OL?$pYGl&+ti9EN6GgnD~>
+endstream
+endobj
+18 0 obj
+<<
+/F1 6 0 R
+/F2 9 0 R
+/F3 10 0 R
+/F4 11 0 R
+>>
+endobj
+19 0 obj
+<<
+/Type /Page
+/Contents 20 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 18 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Parent 2 0 R
+>>
+endobj
+20 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 2456
+>>
+stream
+GatU5gMYb*&:Ml+bZiLaU?XAC5Td:KZfn+edZ#=N"H5b'h!3l6WE`9d^[DRW;N_\`g&s]N9-e/qbT+n:)%U!Mnat_G!;LsGmk6fmHs!Me$_7i0hr)]Ckas*'Ri*iKaBQYW8<S\e]4$<WE7i^Yp#ZN+GZH4F02S=&U9q]>M*$P6\?)`:-$]\r<Sf-$Q1,j?GItFql1Q.!reAsAV"P&m4K$n;3oQ=g^kl:_*\<l5Sq'!:^hV&$B+RUd5Y,9Z<*>Ek)KrcZ<QT8`Mis>S#DNbM''I>+WHdA%$#(ZgECMMpn5A3X&7o#[r"N&+pnk&5iO6id>ffnYO;Z5:7%&lnOYnPZ5O<VD\THa;g27rTX\-Q#M3(>;7FdX&Q[&oUIa\oQj"daUNXTSETj=.V'qi"JU^'l:V,])B*Nr=Ub4686e97#mCL*c*a];H"7d\Ht)(7dj^m1ot3,2,FQ4/`('D?6\*<Nc"KTaW&YiFheYQH8Y9_7I0#!;+[k.s[-r6fla;fBkgj`0:i'?\"ABQ\i>6e)f5_GsN"[0Dr[;"M&o1M!/8GoLDgrC'`H931D"FK<41/^Yh=b9UcNmk98?b0"V_.1G*V.:2>?b"c<MhM_#P,XX#)<NT#51l4>u&/_d)Gh/ZO&uW\"N_dY8i`2kqOZS=tiH/=3,*e3GC,p`d0+dFaKgq;r)4E:\`c#;8@#o6kWnBtUnURIS."m/C,_q8ghhi*rZ]B*@mquU"_G(H/nrK27$%NXtSlbZ4[Z.eo,0Is=;C\r#K_qn8(CHC$\Z6LT%46q+_UM+aqT*882)V!<UM)[TWL%'._!c-?q,A(j<XUp#_agsr=k-gc:T*ci=Kd"pWGm6l<&&VYmY4LQT,hH"S>V7EKb\/)kJ0)c*>;'#EO]M(KDPiX;B=hm.et=OR0"lFYl]QZ[S5@Np&tV0Qt$2LP&K!ZU1g)Ec!Fh2/X(.sZ.AE"P]KN2F!;Pu48G_oL2b-"cli/aP'Q+@S])OWCQs;7.`tgupg+]\EF!Ob4dWgYU<>I5Rqo(p3f&u^dd),Pc;25sh6p:l>m\N>ddq_$em(,DJi)YlcJ(ak`BQBM<(:T^IZ%0ZZK`q8+JdN9b_g)DR!.ji&WJ?8iOiqpAgiY%aj+9DQ$.W2bDa%s$s9T$AP&&GdA>on$uR0]e)ja(2"b[q*2LYa34<;&j\hX@A+1m8B0u$,L.RZ\V%3I8We\,bn&'=LFW$cB.5iJ\d2R+$YQB<cI=AVGO3tZSEt,_@12!FY.Kki\G58)F=OOr^f2@_%k&&7K&Pk4'Fi'Js-q660;;+j>n14'Tf<h^nF'`]O8m/C;C)c;>>YXU?DT^@jU;W3@$Yn,@9prG<YH0eJ%ur%cAsaEfN[RFI[p(HEG^?#J1&8.+W9_T,e3.bc/'=LFcs;Y.:nU7q]o:DkS`%+\]jO&0%D<[e".Vs1en4!JdZaKZ6C,mS6kIZM_ncd%A!c#js#V6od/!.h_RT$,p';V:,`7mYY@+$Z=nkQ*H*I=*GY2/K5^G%L-h5(ccB+H]][jiW0GDC#,DtA!@0`[Ji5M(eaI!Wn&coJg#A=?84?mg$MreEPo!57Z"Squn+:]AENl&X1moY:K(Vu\NVrW(;&c6.POk305=a&8jU?e$/G>i2B](7K%N0('>gIcs6;OTCQJe_`^MFUL:^G3l'c`]jg6-q3jq=R3)dlGM:>#XJUc3JA&[[$?aWciIkXbGIE>`&(q?n\g9gS?qRY?flB[4.\f,jUB,'Q>S&"-*h5-MFps#l$1><jY<R7UfP8j:'[a@G<%<qE#)a*kh8@EHr&i5hZq3AGLlsZL)gITXKa`^@#/Nc114K?cK!o>Ckt$*/VpP0Fk\Ye]`P]QhSis*Q0[5ROn[EPQ+mb>FEt(6aJ/O2WVk]@0"NU_$[`g"2ah4TZL*9#>m=3V9fp*/+8sh9(UjYfFH?M2d6Cq.Y=h@r^TknCHlZ]qU;fNmA0oB@ak`uYuA/Z6&+g[p)PE+2g</4I=ZPdS"a;sr,%aKm[?Ml4QIL8dp>jK9@aE>jSI>9:9=n&C4(RuFo"o3rVOZm>\k%W&FY&Ho`kuC]rfFG?^L"3LFYME)Ap54#87>@%LDW7Il)h>FpO^q6hkGPr-1&OO*8TMN/$iL$nXstQ9C%7KH]S'6mDh3%j2_R%gM=>g5U.!pY*+j"T-P-,/A8\N[0V=#;cA>:lFMU_4+Uj^V@2V9Y9@=Et4Yll$J!UVW6C<QR$f:m'"M#R!$U,L'DuD]"PRIaeS"*\O?Ar^Q*/[r;akS<L"Ss_Jsq]MJrF6`CENF2!hi'I-.tPY'8Z.F<1s1g1etogcaEPIqQ.>Si;)PEU\5%)@\\R`n"#o"eOlLn\F:g5q=hqcSEjKTDn0HHlClCah:MYRl_#^js@*I(nY0;j$,fi]&`=F\PC.G!PY#_bbX@i)o-[,2P^/rXSYcs:uUdJ<Ak#a"jUkd_k&h(NrB.7;-WS~>
+endstream
+endobj
+21 0 obj
+<<
+/Type /Page
+/Contents 22 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 18 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Parent 2 0 R
+>>
+endobj
+22 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 639
+>>
+stream
+Gatm8c&S8I&AI<Vk.%NkD]B$6f<e[0de6KPosC'BR1NH>VRFT)IJOGXRmUCs:pWL*JFUkX1G]XZI*(?M)Lur:\+^Nr'$<AY<2<>S^o!Y#R*"MUdlXgt792[F(#j+nk'W2u(W3\bB,j4/K?@G<Uh5EcLbWSkY7GUD..\EB@\h_'9`Yr3fF`@C4U&-R._l$-H>RG(4*BcEn"$NA:jTLBF[")Z;frGBG'4@2D+p>7f7RjC5/_df`CJFdiHTE/>J5[[4-]3mk-GPTN'U+>$f^8(1]>2B^Y#EMfd:/cP$N[(rA1cc%9t]O^t,r"KPtOG2;k$e1KfP#6I,4'GrIrlZ@Mupf@^F((LjRfm>5u[&.bl<0Cj"<!)+iT$I$)^C5Qsue$7^^=KJhN/Cc;nOX@lbMPXE]"_2>5CZrP)kD<<RM'm$hrR2WU+@E.^qn71_Hc*94;&e;Yo?ViW3"LF]pp!&ff2Gc6BN$=\P)H173e^A"m+K4g1WDS;BU,<8_!cZ'E=.jS]s>FHcJ*YHHYc/6G]^#VV2mZVO2:6@e2KK1aFYJ(B*"ccBRiQ"=@>q`gE;]\/)+HI8&tVm".jj%cWE>A#e`5Qg(4Q@E;Q4M:H9J1ck'Ae%>DSF6>,:b_[C(k!I[7j3W~>
+endstream
+endobj
+23 0 obj
+<<
+/Type /Page
+/Contents 24 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 25 0 R
+/F2 9 0 R
+/F2-0 26 0 R
+/F3 10 0 R
+/F4 11 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+24 0 obj
+<<
+/Length 8803
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 48.51969 781.2047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (6.4 Example Computational Flow) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 762.0047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Step 1: Take income, category budgets, and expense details as input.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 742.8047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Step 2: Validate the entered data and store the expenses.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 723.6047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Step 3: Ask the user to select an analysis operation.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 704.4047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Step 4: Run the corresponding calculation function.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 685.2047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Step 5: Display total spending, category spending, budget status, savings, and spending percentages.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 666.0047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Step 6: Repeat for additional expenses or allow the user to exit.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 641.0047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (7. Computational Thinking Concepts) Tj T* ET
+Q
+Q
+q
+1 0 0 1 53.85827 510.0047 cm
+q
+.827451 .827451 .827451 rg
+n 0 126 487.5591 -18 re f*
+0 0 0 rg
+BT /F2 8 Tf 12 TL ET
+BT 1 0 0 1 6 115 Tm (Concept) Tj T* ET
+BT 1 0 0 1 127.8898 115 Tm (Application in Project) Tj T* ET
+BT /F1 8 Tf 12 TL ET
+BT 1 0 0 1 6 97 Tm (Decomposition) Tj T* ET
+BT 1 0 0 1 127.8898 97 Tm (Breaking expense analysis into separate calculations such as totals, category spending, budgets, savings, and summaries.) Tj T* ET
+BT 1 0 0 1 6 79 Tm (Abstraction) Tj T* ET
+BT 1 0 0 1 127.8898 79 Tm (Representing an expense using only relevant information such as amount, category, date, and description.) Tj T* ET
+BT 1 0 0 1 6 61 Tm (Pattern Recognition) Tj T* ET
+BT 1 0 0 1 127.8898 61 Tm (Recognizing that the same total and comparison calculations can be applied to different expense categories.) Tj T* ET
+BT 1 0 0 1 6 43 Tm (Algorithmic Thinking) Tj T* ET
+BT 1 0 0 1 127.8898 43 Tm (Designing step-by-step procedures for recording expenses and generating a financial summary.) Tj T* ET
+BT 1 0 0 1 6 25 Tm (Data Representation) Tj T* ET
+BT 1 0 0 1 127.8898 25 Tm (Using dictionaries, lists, and numerical values for expenses, categories, budgets, and income.) Tj T* ET
+BT 1 0 0 1 6 7 Tm (Testing & Validation) Tj T* ET
+BT 1 0 0 1 127.8898 7 Tm (Testing normal, boundary, and invalid expense and budget cases with automated unit tests.) Tj T* ET
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.5 w
+n 0 126 m 487.5591 126 l S
+n 0 0 m 487.5591 0 l S
+n 0 0 m 0 126 l S
+n 487.5591 0 m 487.5591 126 l S
+n 0 108 m 487.5591 108 l S
+n 0 90 m 487.5591 90 l S
+n 0 72 m 487.5591 72 l S
+n 0 54 m 487.5591 54 l S
+n 0 36 m 487.5591 36 l S
+n 0 18 m 487.5591 18 l S
+n 121.8898 0 m 121.8898 126 l S
+Q
+Q
+Q
+q
+1 0 0 1 48.51969 485.0047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (8. Initial Team Work Plan) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 452.6047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17.2 Tm /F1 9.2 Tf 13.2 TL (The project will be developed collaboratively. The exact division of work can be adjusted according to team members') Tj T* (interests and progress.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 53.85827 358.6047 cm
+q
+.827451 .827451 .827451 rg
+n 0 90 487.5591 -18 re f*
+0 0 0 rg
+BT /F2 8 Tf 12 TL ET
+BT 1 0 0 1 6 79 Tm (Team Member) Tj T* ET
+BT 1 0 0 1 133.5591 79 Tm (Initial Responsibility) Tj T* ET
+BT /F1 8 Tf 12 TL ET
+BT 1 0 0 1 6 61 Tm (________________) Tj T* ET
+BT 1 0 0 1 133.5591 61 Tm (Core Developer: overall system architecture, core Python logic, integration, major calculations, debugging, and final project integration.) Tj T* ET
+BT 1 0 0 1 6 43 Tm (________________) Tj T* ET
+BT 1 0 0 1 133.5591 43 Tm (Input handling, validation, expense entry, and testing of calculation cases.) Tj T* ET
+BT 1 0 0 1 6 25 Tm (________________) Tj T* ET
+BT 1 0 0 1 133.5591 25 Tm (Budget comparison, category analysis, and spending-percentage modules.) Tj T* ET
+BT 1 0 0 1 6 7 Tm (________________) Tj T* ET
+BT 1 0 0 1 133.5591 7 Tm (Savings logic, data representation, documentation, and test cases.) Tj T* ET
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.5 w
+n 0 90 m 487.5591 90 l S
+n 0 0 m 487.5591 0 l S
+n 0 0 m 0 90 l S
+n 487.5591 0 m 487.5591 90 l S
+n 0 72 m 487.5591 72 l S
+n 0 54 m 487.5591 54 l S
+n 0 36 m 487.5591 36 l S
+n 0 18 m 487.5591 18 l S
+n 127.5591 0 m 127.5591 90 l S
+Q
+Q
+Q
+q
+1 0 0 1 48.51969 333.6047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (9. Expected Outcome) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 274.8047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 43.6 Tm /F1 9.2 Tf 13.2 TL (At the end of the initial project phase, the team expects to have a functional Python program that accurately records) Tj T* (expenses, calculates total and category-wise spending, compares expenses with budgets, and calculates savings. The) Tj T* -0.069682 Tw (program should demonstrate fundamental Python programming concepts and computational thinking principles and should) Tj T* 0 Tw (be backed by a passing unit-test suite.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 242.4047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17.2 Tm /F1 9.2 Tf 13.2 TL (A later version may expose the same logic through a simple, user-friendly web interface so that the analyzer can be used) Tj T* (for monthly and yearly financial tracking.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 217.4047 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (10. Example User Scenarios) Tj T* ET
+Q
+Q
+q
+1 0 0 1 53.85827 86.40472 cm
+q
+.827451 .827451 .827451 rg
+n 0 126 487.5591 -18 re f*
+0 0 0 rg
+BT /F2 8 Tf 12 TL ET
+BT 1 0 0 1 6 115 Tm (Scenario) Tj T* ET
+BT 1 0 0 1 127.8898 115 Tm (Example) Tj T* ET
+BT /F1 8 Tf 12 TL ET
+BT 1 0 0 1 6 97 Tm (Total Spending) Tj T* ET
+BT 1 0 0 1 127.8898 97 Tm (A user enters several expenses and receives the total amount spent during the selected period.) Tj T* ET
+BT 1 0 0 1 6 79 Tm (Category Analysis) Tj T* ET
+BT 1 0 0 1 127.8898 79 Tm (A user checks how much was spent on Food, Transport, Education, and Entertainment.) Tj T* ET
+BT 1 0 0 1 6 61 Tm (Budget Check) Tj T* ET
+BT 1 0 0 1 127.8898 61 Tm (A user compares actual Food spending with a planned Food budget and sees the remaining amount.) Tj T* ET
+BT 1 0 0 1 6 43 Tm (Budget Overrun) Tj T* ET
+BT 1 0 0 1 127.8898 43 Tm (A user exceeds a category budget and receives a clear warning.) Tj T* ET
+BT 1 0 0 1 6 25 Tm (Savings Calculation) Tj T* ET
+BT 1 0 0 1 127.8898 25 Tm (A user enters monthly income and expenses and receives savings and savings percentage.) Tj T* ET
+BT 1 0 0 1 6 7 Tm (Highest Spending) Tj T* ET
+BT 1 0 0 1 127.8898 7 Tm (A user receives the category that contributed the largest amount to total expenses.) Tj T* ET
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.5 w
+n 0 126 m 487.5591 126 l S
+n 0 0 m 487.5591 0 l S
+n 0 0 m 0 126 l S
+n 487.5591 0 m 487.5591 126 l S
+n 0 108 m 487.5591 108 l S
+n 0 90 m 487.5591 90 l S
+n 0 72 m 487.5591 72 l S
+n 0 54 m 487.5591 54 l S
+n 0 36 m 487.5591 36 l S
+n 0 18 m 487.5591 18 l S
+n 121.8898 0 m 121.8898 126 l S
+Q
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+52 350 490 100 re
+f*
+0.85 0.85 0.85 rg
+n
+53 431 489 18 re
+f*
+0.55 0.55 0.55 RG
+0.5 w
+n
+53 449 m
+542 449 l
+S
+n
+53 431 m
+542 431 l
+S
+n
+53 417.5 m
+542 417.5 l
+S
+n
+53 404 m
+542 404 l
+S
+n
+53 390.5 m
+542 390.5 l
+S
+n
+53 377 m
+542 377 l
+S
+n
+53 363.5 m
+542 363.5 l
+S
+n
+53 449 m
+53 363.5 l
+S
+n
+181 449 m
+181 363.5 l
+S
+n
+542 449 m
+542 363.5 l
+S
+0 0 0 rg
+BT
+/F2-0 6.7 Tf
+8.04 TL
+ET
+BT
+1 0 0 1 59 437 Tm
+(Team Member) Tj
+T*
+ET
+BT
+1 0 0 1 187 437 Tm
+(Initial Responsibility) Tj
+T*
+ET
+BT
+/F1-0 6.1 Tf
+7.32 TL
+ET
+BT
+1 0 0 1 59 421.8 Tm
+(Yatharth Vaishnav) Tj
+T*
+ET
+BT
+/F1-0 5.8 Tf
+6.96 TL
+ET
+BT
+1 0 0 1 187 421.8 Tm
+(Core Developer\072 architecture\054 Python logic\054 integration\054 calculations\054 debugging\056) Tj
+T*
+ET
+BT
+/F1-0 6.1 Tf
+7.32 TL
+ET
+BT
+1 0 0 1 59 408.3 Tm
+(JITHVAN REDDY) Tj
+T*
+ET
+BT
+/F1-0 5.8 Tf
+6.96 TL
+ET
+BT
+1 0 0 1 187 408.3 Tm
+(Input handling\054 validation\054 expense entry\054 and calculation testing\056) Tj
+T*
+ET
+BT
+/F1-0 6.1 Tf
+7.32 TL
+ET
+BT
+1 0 0 1 59 394.8 Tm
+(SATHWIK SANDESH) Tj
+T*
+ET
+BT
+/F1-0 5.8 Tf
+6.96 TL
+ET
+BT
+1 0 0 1 187 394.8 Tm
+(Budget comparison\054 category analysis\054 and spending\055percentage modules\056) Tj
+T*
+ET
+BT
+/F1-0 6.1 Tf
+7.32 TL
+ET
+BT
+1 0 0 1 59 381.3 Tm
+(YASH SINGH) Tj
+T*
+ET
+BT
+/F1-0 5.8 Tf
+6.96 TL
+ET
+BT
+1 0 0 1 187 381.3 Tm
+(Savings logic\054 data representation\054 documentation\054 and test cases\056) Tj
+T*
+ET
+BT
+/F1-0 6.1 Tf
+7.32 TL
+ET
+BT
+1 0 0 1 59 367.8 Tm
+(ROMIT RAJ) Tj
+T*
+ET
+BT
+/F1-0 5.8 Tf
+6.96 TL
+ET
+BT
+1 0 0 1 187 367.8 Tm
+(Unit testing\054 final testing\054 presentation support\054 and coordination\056) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+25 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+26 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+27 0 obj
+<<
+/Type /Page
+/Contents 28 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 18 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Parent 2 0 R
+>>
+endobj
+28 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 1345
+>>
+stream
+GatU4>Ar7S'RnB33%kBh_,5<\,kil>'!/m+A[AYTjFrm:M601F+uS!NofJrua*,%]V-kFN-1^rYS`_[,+$Y>URl:=kCUeWq+:)ES$pj7!Yl5[2f2l=_!jaZ-]LB%uQB7u3(]&-/qs_"s?h`Xs+p8-Igtj/]Leo!D;fK&cnDH[Wo6LtLjmQUU):lPPQ9Xp2,Glm]OpasGmhrD2QJPsG8Gu&mF[`"igTD9uJ4J=OQBN6T^NGbK$A9472\[R'E/W%dhe<Us.!d?G'gNm[S#5;oNVf:b-Tl&:XWa4![%U_Spe=JP;3r/8`_1OtGX9i+>`:Am+GjVI6ro7r;+hTbDD$:a2!VQGH,\IgJI2pHgn/:5JI,^h,*^qkn"?>*PoLO%/So+B3,G"a%K[1d*C6sgE@389JMg`8`RRl%[UT$7Viia:7=i+KUkauO$;n:.0CW,rP?bC5A_tk[onFk6P-1kUO[ARhgunPN"!pL'YC>iP]:C_6AhPDe?L)=^p'!XJ!t%B<[bkA/R<BtS:bXVZc/,GBn>'^\]K$8g05_B3V9Xj".koR-&;[@5%e^Q'e)2j93:b-"3T4XsN!CMQUkMODCo)QW9SEDb0Teb5);gJ:1Egcjg0+ek@CRRg\7Sk,_&X+=LIWTa-cu[=RQ[)rG^=!g^IUKENrHH8Sq8d&bk'S`(c0Eg0hT)p&gQ]?2ksTeXUb^j/9ioI/esb_GpBD(-Di2m>=j9uI^.,0GS5F@eGaEM$ELM+IRA^/BcCdd,Jh6L'dh\[W>qe>g=RP<-O*e,/uWI_ALuso/9?FQF6l[2](FYNX*oi0i!k<q6'iImO+)hK/m:=EDEjX.ED$fESB8rRELPTZSJO"SWYJBD(4>1fG$8i:XBUk>C40j-XRKWraRR3Amm5FY4@H@gEqAEN7(AW]^2G0-Zoe]hfA_d?7i\9Z0RIKfZ!hVb;Tf@CSMPe=:UoWB?;A=q:,23q@G`)!_2Ks_)(^ispEsflC@ll"7XYW]eB.+L`JO:5k_j.\Ob7pkAHV;'P0#V,nX?Mgk@&<p`m1tnD5Q`dh2S\D0h-h%P@\#_00&Kqi;><#X,7R!O5sP::\t9m,g#BS,`5Lo_Y=pab_.[D1^;&a[$!8eh"q(mp8Su`=(>!^Z6liCrGn;b`#d.5$W,BkmD.)6j2ScklWj:AWH$A9=pn?8flM$n%Q2K_$<4OHko72!MligsNZO);KQGO4hq25l3,h[ehcO#Y+^]Q<Z'F4=OV[<_j[=E1g,G?>l9[m7gGjWAaN[+SPFWc6eN@2;m'KROrr'XHdmH&Ee4%KcqQV!+i@'cAM$3Z,Vs<!3U9"Sfjd[CARdKPPc=_4.q@>:hZNC~>
+endstream
+endobj
+xref
+0 29
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000148 00000 n 
+0000000197 00000 n 
+0000000504 00000 n 
+0000006995 00000 n 
+0000007102 00000 n 
+0000007209 00000 n 
+0000007316 00000 n 
+0000007428 00000 n 
+0000007512 00000 n 
+0000007590 00000 n 
+0000007788 00000 n 
+0000008271 00000 n 
+0000008304 00000 n 
+0000008412 00000 n 
+0000008614 00000 n 
+0000009858 00000 n 
+0000009922 00000 n 
+0000010124 00000 n 
+0000012673 00000 n 
+0000012875 00000 n 
+0000013606 00000 n 
+0000013887 00000 n 
+0000022743 00000 n 
+0000022851 00000 n 
+0000022964 00000 n 
+0000023166 00000 n 
+trailer
+<<
+/Size 29
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+24604
+%%EOF
+3 1 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+ /AF [30 0 R] /Names << /EmbeddedFiles << /Names [(Content Credentials) 30 0 R] >> >> >>
+endobj
+29 0 obj
+<< /Length 24280 /Type /EmbeddedFile /Subtype /application#2Fc2pa >>
+stream
+  ^ÿjumb   jumdc2pa  Ä  ™ 8õqc2pa   ^≤jumb   Gjumdc2ma  Ä  ™ 8õqurn:c2pa:53564d21-bd08-48c4-a645-cb0d56d125ee   ¢jumb   )jumdc2as  Ä  ™ 8õqc2pa.assertions   	πjumb   #jumd@À2ªäHùß*÷ÙCic2pa.icon    bfdb image/svg+xml   	wbidb<svg width="716" height="716" viewBox="0 0 716 716" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M508.749 317.399C516.777 287.314 508.991 253.884 485.389 230.282C461.788 206.681 428.36 198.895 398.273 206.923C376.231 184.928 343.39 174.956 311.148 183.596C278.906 192.234 255.45 217.292 247.36 247.361C217.291 255.451 192.233 278.91 183.595 311.149C174.957 343.391 184.927 376.232 206.924 398.274C198.896 428.359 206.683 461.789 230.284 485.391C253.885 508.992 287.313 516.779 317.401 508.75C339.442 530.745 372.286 540.717 404.525 532.079C436.767 523.441 460.223 498.384 468.313 468.315C498.383 460.224 523.44 436.766 532.078 404.526C540.716 372.285 530.747 339.443 508.749 317.402V317.399ZM470.899 244.776C486.892 260.77 493.488 282.601 490.687 303.412L415.577 260.046C412.411 258.218 408.509 258.218 405.345 260.046L317.401 310.82V277.526C317.401 275.191 318.652 273.005 320.676 271.837L387.644 233.174C414.178 218.353 448.346 222.223 470.901 244.776H470.899ZM357.837 311.144L398.275 334.491V381.185L357.837 404.532L317.398 381.185V334.491L357.837 311.144ZM264.776 269.693C265.207 239.305 285.644 211.649 316.453 203.393C338.3 197.54 360.505 202.744 377.127 215.573L302.014 258.937C298.848 260.764 296.898 264.144 296.898 267.798V369.346L268.065 352.699C266.043 351.531 264.776 349.353 264.776 347.017V269.691V269.693ZM203.391 316.454C209.244 294.608 224.854 277.978 244.276 269.999V356.73C244.276 360.384 246.226 363.763 249.392 365.591L337.337 416.365L308.503 433.013C306.481 434.181 303.961 434.188 301.939 433.02L234.971 394.357C208.868 378.789 195.138 347.261 203.391 316.454ZM244.775 470.9C228.781 454.906 222.186 433.075 224.986 412.264L300.096 455.63C303.263 457.457 307.164 457.457 310.328 455.63L398.273 404.856V438.149C398.273 440.485 397.022 442.671 394.997 443.839L328.029 482.502C301.495 497.322 267.327 493.452 244.772 470.9H244.775ZM450.897 445.982C450.466 476.371 430.029 504.027 399.22 512.283C377.373 518.136 355.168 512.932 338.547 500.102L413.659 456.738C416.826 454.911 418.775 451.532 418.775 447.877V346.329L447.609 362.977C449.631 364.145 450.897 366.323 450.897 368.659V445.985V445.982ZM512.282 399.221C506.429 421.068 490.819 437.697 471.397 445.676V358.946C471.397 355.292 469.448 351.912 466.281 350.085L378.336 299.311L407.17 282.663C409.192 281.495 411.712 281.487 413.734 282.655L480.702 321.318C506.805 336.887 520.536 368.415 512.282 399.221Z" fill="black"/>
+</svg>
+  jumb   )jumdcbor  Ä  ™ 8õqc2pa.actions.v2    „cbor¢gactionsÅ§factionlc2pa.createdqdigitalSourceTypexFhttp://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMediamsoftwareAgent¢dnameggpt-5-6gversionggpt-5-6dwhenx2026-10-01T06:35:54.644166ZrallActionsIncludedÙ   §jumb   (jumdcbor  Ä  ™ 8õqc2pa.hash.data    tcbor•jexclusionsÅ¢estartcãflength^ÿdnamenjumbf manifestcalgfsha256dhashX Ï1Òlò¥Ö®Ø:˛;ïŸâÉáôNÛ?U"¥≤◊°úë<}cpad@  âjumb   'jumdc2cl  Ä  ™ 8õqc2pa.claim.v2   Zcbor¶jinstanceIDx,xmp:iid:03118532-14c2-48f8-a9f3-8ac8f6b52864tclaim_generator_info£dnamegChatGPTdicon¢curlx$self#jumbf=c2pa.assertions/c2pa.icondhashX u>=W1í≥®NÎL˚¡åt∑'w÷–6«e6„ÒkspecVersione2.2.0isignaturexMself#jumbf=/c2pa/urn:c2pa:53564d21-bd08-48c4-a645-cb0d56d125ee/c2pa.signaturercreated_assertionsÉ¢curlx$self#jumbf=c2pa.assertions/c2pa.icondhashX u>=W1í≥®NÎL˚¡åt∑'w÷–6«e6„Ò¢curlx*self#jumbf=c2pa.assertions/c2pa.actions.v2dhashX Wn≠9´™CŒ¬n·ŸG∂íëeù=‹™ç_9© ÔZD‰¢curlx)self#jumbf=c2pa.assertions/c2pa.hash.datadhashX ò∑õ‚/ﬁ=Â˙J©¿≠ê°föØœÂ’‘~◊¸£shdc:titleiimage.pdfcalgfsha256  P8jumb   (jumdc2cs  Ä  ™ 8õqc2pa.signature   Pcbor“ÑYË¢8$!ÇYà0ÇÑ0Çl†•¸ÈpåÚÄ1ÓDds0	*ÜHÜ˜ 0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0260422155105Z270423155104Z0G10	UUS10U
+OpenAI OpCo, LLC10UOpenAI Media Service0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç ù∫jLMóÍÅâ∂—æ^XNr°ôﬂiq|Â!#”Å¢5úL£J<Ôn+øÊdÆ◊ÑKi$ZcœÍv
+ê≤e€|<ç·˛¡3wØ'ﬁ; :¥cáòÕMúø¥3D™T07F∏˝öyDsWU£c|›¨X/ÊzÆﬁ•ò√ìNHZ¯‡|§íK’l∫ ¬*»íæu‘îgµW™jöm00,◊Uaåj“S∂ x^ECûNí£ÄÒØ[—≤Î˛ãÔ∫◊7	ï´d-ô…áö¯ø.–ÁcÄñöy†7ì6£5…H…,òcÈDõ5¨πßSlúhs»
+9ÃIÛ £Çg0Çc0Uˇ0 0U#0Ä9=G‹óèØà{MsÕÂÓ§•*0o+c0a09+0Ü-http://crt-c2pa.ssl.com/SSL.com-C2PA-I-R1.cer0$+0Ühttp://ocsp-c2pa.ssl.com0U 00
++ÉË^0)U%"0 ++$
++ÉË^0UÛùM‘Àùr¯F
+vG•hOt0Uˇ¿0	+ÉË^
++ÉË^
+03	+ÉË^&$019bc403-5cd7-7669-afe6-fdb17177d4280	*ÜHÜ˜ Ç Ç8óle°7 Ò˘Ìt∫’¶[5ıglœ+fi@Õı¸“rVﬂ ï(Í¯fﬁBC=¯x†h(â≠µÓ¸ı2“å∏_ÁlÄnÎ[|ó[0Á.B∏∆pö˛˛ 	¨5F’†åIEÄ√∫íU«Zùo“Îÿyõñ:ºDê44}ÙA•3ó/.lQR
+m=I∞À«ÜXÃ‹Óû.È∆9∏3\ ⁄Ó W3T.p(J%)Oí|.“˙›g.zËPx9Q∫É:⁄à~ê#êíıbXöÂ¬®sÜû≈ÿqÈÔ\d{ëÓ7/vòxVdÁoB—}íºÖjomdÖÿˇ"ñÌπÔ≤–\Ñ}h]5[K±≈iHyÊhé†ƒaò:L¯¿$yÂ¶h‡Ô˝÷ê÷.-AduV_ìî∂°úä<∂¿ËmÛ≈CÁv,h§ÚÊÀãàïË{*r$Å=!∆cm/%Ä£ô[™)•˝GÍ·˜kÂ˚[P&m+°Ç]1ı›b®|2‹L«•,r0PÄWìÇ‚ËÆ≥ßØY4ÆrÔ*ùÆx¨‚3ÏSµ…ô“(®*7°N´¸Ã~Xõ'mE·¥*úΩ0W°1. .…‚»T€°íOæ$5ò˛/i‹∏M„ﬁ/Ëlı¡ä‚”˛rw”®+‘WóÆáÿ æì∂âYS0ÇO0Ç7†'+c»ÃM-õÑQrlÙú^2QÆﬁ0	*ÜHÜ˜ 0O1&0$USSL.com C2PA RSA Root CA 202510U
+SSL Corporation10	UUS0251222181730Z301221181730Z0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç À:¥Õ∏úÀ)V∏yß¯kˆ˘ÿèr√¶ò≠*A⁄a.GRΩtQæ]ÏzÇ∂¿˚˙Ë'•ãË˛bÛ`Ò_H ssï‰NnÃNz5ﬁX·◊Ç‹“GCwõﬂHàyü£9§YN^‡NGóÚuB◊v=∂§"‹Ì∆o‘rFå÷Q«µ∑zÚì˘#'’ÄPuäp†hÈÁºÑ(|ú*Í)©¿/˛…vFU∞/cÍ}ûÙ∞D§@ﬁ@6\DäTkWHˇªo§’Íé¬◊|ÿºŒiø† MìE;ô.y“œûü)ªFŸxc0ñ3Qú^ìm˙Â4JXx≥)l]|∏uï<ôw!{ÿ¥JÎ⁄Õ«
+÷…¢ﬁÆó≥∂Qñ⁄íõ√≤ªPƒ˛∂§Lï]-íjObÂ‡*˜i†ú’πì ⁄—ª^O∆Ø˘)L–…ÏÎÛ≤qP{v'hë˘Pà∏w5ÿÕ°·◊”)ÁJ∆áTY$¬g≤m	5€∫Œ∏F•‡ã⁄·ßüjŒ`“ƒ˜¡ﬁsyU‡p¥ÔÍÃ«˛vâNf
+ià-Ì√F¢*‰å‘úWF-Xb’ ®˙~¯¬ŸajÀ5]†ì£≤e®/ÌÔòÁ¸~∫HÙ™°q¸ìØÍßNsài’B¿˘ÑíÖOÀT≥=:¯›)ey Cûñ∏áXñ!Ô—ë{ £Ç&0Ç"0Uˇ0ˇ 0Uˇ0)U%"0 ++$
++ÉË^0U9=G‹óèØà{MsÕÂÓ§•*0U 00
++ÉË^0U#0Ä¸*Ju:Ä˙ôcìsWÏæì∞}√{0x+l0j0$+0Ühttp://ocsp-c2pa.ssl.com0B+0Ü6http://crt-c2pa.ssl.com/SSL.com-C2PA-Root-2025-RSA.cer0	*ÜHÜ˜ Ç Œ6˙>Ôñ6-éØUfˇ{+ kVıÀ≠Ω*Å≠•¶–M£>ì‰ìi’‰å®nÊ7T‚%úÏef(<3=¢ö¢ªÕgdJÁæt!°n√´&ƒ;,⁄Uπ˝GN‡çxõ7Éƒt;≈GaÔmAr§€]CS…ñNÂ‡:ﬂ®›.—ØXó÷ÁÙ_r#<kœΩ9´åì®èßvY>·íı˜Ÿ˚Fb´nn‘àF†≥/*j_•N⁄¯‘¸ÃŸ£<©wE
+¡˘òπ9ÀÃ°q¿*Çq”‰ˆ%‚Q!m÷ﬂ‰SçoJ}é^¿∫’wy!ÅzŒÌ˜õé∂≤äBVùèkA*˛kúãÓ£(œ_ÛÈ–d÷Ó¬âKÎíœıØ¬'M∏ë°7%ôÊ˝Ä‹Ùº«7{æ¥-gX/Á√≥ãqÂDz0∂•≤u>[#~;”T¶:π«Ã3’j5zÅv/˛W⁄i¯>?ÔTèã{F√cû˙Ìƒ/pÑ+ˆVÇÙßÀ$◊l^${:Ω©X;i≥úè“ptˇãn&ª√´E«SñúGµ∆F´^ı¸àãh£5Â|jïeµ´Îπˇ∫∏‡õJG≤ŒÏ/â}ÓØúMƒ…Œı2=è˜&4˛"ãzÌ˘^^g_Q[€$V˚—Y°∑ﬁöf	∂—Ü.˙}~ïyõDf|6Öˆı£gsigTst2°itstTokensÅ°cvalYä0ÇÜ	*ÜHÜ˜†Çw0Çs10	`ÜHe 0ÅÜ*ÜHÜ˜	†wu0s
++Éø0010	`ÜHe  ØïK6.≥©ranF÷Õ€Iôª>êf˘}-û]¥´∞e.d˛√Ú‰920261001063558.163279Z0Ä[i‚~%ΩåÇ†Çf0Çˆ0Ç^†a€F(2äåçJ∑ø˛`„l?q∑0	*ÜHÜ˜ 0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CA0260408174626Z370709174626Z0u10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Leaf0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ Í ≈≠î˝˝'ü«xßa ˇ)a*˚°àÕ_®¢óùâ/ãë»º∞ñê=UÇ¡ñé6j≠âiËê€,D2É®
+ÕwÂ5ËÓ®d[˛∏‡éùÁ °(√5›ß7È"˜	Móö¥Ñs¿.|©PG(†¥i∞á)zY˛5B˘ŸiRJ 7ÚhÃÒ-∑Çñ KF\=§Ü∏KEf8¢NM' ï∫uÃNájüt√ $_ƒ~\Æ˛ÛïÌ ëﬂ<ıÜõ*^÷–›…˙»M√…ÑZI,‰8s`R∏LÓ∆Û∑∂ÿ›j©Œ ∫]÷ƒ\5dÚ#S?bée]p+‘…k	ÅERËWÌZF]⁄]vú%yhÉQ§òÑuëròUˇÿ„Cb±Ìig'Aº≈èÚj+ÉIË·-4ª9ØgΩ¥ï»≤ΩEgÕràî_UK,≠ØÌ•Ù$Øw>ÉädQèëå9ñK∞=Æ˙ô°>å=æ6°.ıcµ £x0v0Uˇ0 0Uˇ¿0U%ˇ0
++0U§'TÇ¢äÄ{=≈ÜÕ?pŸ¬ÉôQx0U#0ÄÚ∞«T=#CÖ‹ s–rÄ=∏®0	*ÜHÜ˜ ÇÅ  ˚$OA¿¿ºò≤2 ç ôH5OƒFV~ß>?∂•#˘*H>‡QùE@x¡ªÉNìP…õ'ñhﬂMŒÚˆ“y´ÔÍ¡⁄?ıòYÊpÕâÙÓGã™ÀÏˇå~·FÿëÊú∏‰4Fˇa“x¯}89„RÌ_fËs¿ r;‰®´éÜ*£7!˘;ﬂ{\TÿL«j*KœCt`Äs£…—wØá©˝µ±Ñjnøà*Œö°ö´¢ûÇH7≈cQó€R|og…iB’œı˚≠^ãê‚‡y<.Éjû•Ë%AèÖÌ‰¡†:ç˛ùRPÔáﬁ·dÕU˘! ﬂ∂)Ôü'n—∫4F´J"OÁbw›E#›a-¬1)èƒπ~y´¥W‘¡Ïœ·\{eI∞ÎM´§«'@N¶¥µèœ|√¥Cßv”^0cÓ®Æ5(td´Z5„[/:>N
+a÷0MCõˇN.∆!π>:, W0ujédK¢–	—◊†g&Amg¯pv∏%&V˘ë&'√KI0Ç~0Çf†ç ∆≈≈⁄∞ºÒNï•Íº0	*ÜHÜ˜ 0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0 260408174626Z21260409174626Z0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CA0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ âº‘π‚»°æaªﬁ<df~ßæúm”©0&<Ù‡k 9ﬂï4Ì©¢eH€7Ü2ÉéÃ
+J†¿Û4l†¿òÕ+ü•ÙÀ|Ÿ&ﬁ~…M¢Ôc[ëÊˆY®“˙N˘Ÿ8+ZÕ`ZòÅò®◊S∆„÷.H¨CW	ÈîÚG˘lEä`∑˜Æ/^¢5NÖ8Öiü4ù–MÿC=Õ4m¸cì¸”pªJËvËjNfI†Ì¸¯æÔö∑®w¨Ô∑8Ãπ‘*3ƒv÷@wÀ˛«]-@”ﬁã<¿÷@AôÀî?,} kR¸û P∑	GE·#U˙±OoTòïÙ}∫¯h·"z‹äëCã∂.C±b†æ $é.Ôø§—MË∏?1œ&=≈ PÍÚŸ$ dÌ’sû.px™ﬁV<˘‘Ä¢Ë≠Øˆ˚®£\Àh´D€0wÚƒ4tkUm∆á˚Ú2<ûqE˜ÏP˚˛÷1&ª–ƒMa‚B€Ø√+n_+Ê‚∞Ôç\DÕ¿s}è¢ÈΩmÇº%eÑ0iÌ £{0y0Uˇ0ˇ 0Uˇ0U%0
++0UÚ∞«T=#CÖ‹ s–rÄ=∏®0U#0ÄX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0	*ÜHÜ˜ Ç íÏ7\ﬁlÎd⁄Æ°	0rÆ‹rı;ºz=÷∆·/ˆÉ3}ËW@NLô™k‘ôŸã€k÷L¯ –Y3”°†8\#àD$˚á·ˆì'º°ÌL_g]ˇ5´1“Ï{‘@C7O¬Ñú∫d»∞¢~ö6¯·–Ç≥PC≤‡UΩÄî»YRNJtﬁ]«EXõ∑˙0™;‹Gº’.,π8c,yZ∑›U≠=BﬂàœÒh˛s ‘Z∑ﬁ$óë¿Ág˛‹¶
+Û•F≥QœçØ_„»∏@∆Ω„˘÷Kq–d]Âd¬K¿^w—=«[ûœ{˝îîÁKQ⁄˚dÙ´5îÒˆæ~+›≤ö=P›P√ñdém´sü(;w–óÌoEO±3._FÎÉ∂©aº◊ÇÆ¯Äo¬„i0Êm|:Dí+ò-Ø‹4¡æ•*HÁá»ﬁ8µ3 „ÑPpÒ≤KﬁçOˆë‹_Ö˙ÒÊ—◊ ßÓ¥üˆ!x)Å„pXwÜ§:KóÉFË⁄¬jv…©À!Eæe±†Ü.ÄºYKMõCm¥◊Ñ‡¸’»aêCéjù√Ò!<Ñ]˛;÷ÿ#9E_q˙2˝†ÄïDµO Â√t˝‚NárÜÙQáΩ‘µ+5lí§;kjù∫˝¿;úv¬’9I⁄„î>Pj◊L‚âaùÔÎœ≈√@npz80ÇÊ0ÇŒ†P;lâå$3,è˜Oé˚}ÇÏ0	*ÜHÜ˜ 0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0 260408174625Z21260409174625Z0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç ˆíÈ“∫≠û·¨u®Vÿ™±≥jí_ñyıí∑-$¯ø¿Ø`æ¡öÕyö‹lö˛6ö¡ò§?‰,ù∫••Ps≥
+¬˘ÛƒI/xΩ“ÏºÁ?Ùõ—Ú†a¢,â% Q˘%ú“∆/ÙâƒA˛&”m5ÕÏª5`@®ÖQæˆÓêòÒ*ÿùzkjŸ.ŸcÛÂ\)≈Ü"¡ähÕÎ8û©Pñ[#C˚8ˇB|;:°Q/%…H‹1ˇPrÓ|°wÕoÅaÛ?ønË“±¶6‰k2˚˛w®^õ\››1êLéeˇÅÀAŒ(1S CŒHn}÷d≥)‰¥.:∑TZrVWÛ®j}ÔÊa›e»H	Iô2t
+¢Ã›ì S¨#ΩÇÖ ±ÔæÌ°w Ó:F3¢ûÏØÈ1f¥fo≤âì†~ï!ŒA¯^éÈÕπ¿’3]x––'1œP0rs⁄j¬¿ìœ≠‹dáˆ˚Nàvı>Ôˇí,ôw.ˆ‹ò∂ù	:˝Ù	«è_ZÈ~H	+µäÉÚ[<,Øë¢ùA∑Rh—ø∞¿⁄O`ΩÓ)™Ìáçq\(åçà£%cEÿ¸{aèlFT;\…∞ÇØÉ»±#?ü[Ó¢◊Tµ*SÆªÖ€¶˙óûÏÑârÛz@…∂ÖXG[Ò$a9¢Lﬁÿ∆®"Úûø[L,À £f0d0Uˇ0ˇ0Uˇ0UX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0U#0ÄX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0	*ÜHÜ˜ Ç X¯ÅëòÚla˛»Ü÷[Ñ¶÷æ∏¶]]IÀ∏°)Õ-ù∏X˘Ñâ=<¯o’j¥*¢UígÅô^µT˚öFÄ„Q S¿¡àWﬁÔÇU~„Ù}Î&¸Éˇ!®¡¨ﬁ€ì´Õ–0v:ìùŒ™g9.Ätﬂm~v/ÈÍPAã8=lÂ‡>Ó/€dT6^æbE∂—!¥Ä<åÎ⁄ú÷J©’Te[k—X~¿IáÎÎK_í;î◊öÜˆ°YŒG8¨√∞td—¿R;°±{(k·ió¯(;'ˇÆ§û˜eÀ†ÙÍπΩîŒD‚ò±
+HhÓU©!•`è˛ ÷}—{Ü úÛ®x–∆⁄@.»Å\b®*¡˚VÁyéØÏÂ€”p˛FÃc®dÒ<ÈØ•dº^øÖ-∞Œ„π”§◊RªpãÜù˚.ø
+ˆ“U+#B+C\Ï°Ça?œqÌ∞˜óÈ‰À¬<¸¨w∑∂‹ ¡LÈâ≤≤/√~ídúµÑﬁÃñ˝â∞KµC}“È≠Ü˝Ÿ-üΩ Ó¿¥GV#|HëNgâ {b¡…^UÒˆ∆Q#WoÔáæ Fyæî±» (ùïäà&UfRÔŸK∫®ZÈ¬,≠ü√\BÛ°ı'dyqå
+Zû˝π˘Eyp·jµ7ñéX˝EøT%åÉ=Ÿ&3#–Xw¶∏1Çh0Çd0Åì0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CAa€F(2äåçJ∑ø˛`„l?q∑0	`ÜHe †Ç%0	*ÜHÜ˜	1*ÜHÜ˜	0/	*ÜHÜ˜	1"  s‰x£r-*Üƒüä¢ÒÃÍ)êö¸3Ï{¬CåQ`0Å’*ÜHÜ˜	/1Å≈0Å¬0Åø0Åº ΩOπ≤êLÅ6gànÔA·m˛Ÿ"ùø[íJ–¢ƒ`F"z0Åó0§}0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CAa€F(2äåçJ∑ø˛`„l?q∑0	*ÜHÜ˜ ÇÄñ e∞Ed÷}‡a ˚*®ı8°È4s1ÆëÊe¡éKá°∆≥˘œ‚5xN;¢‡ƒQË›ÆDC¢Ÿ3Êó4Ô3çKbÒ~∫àı‚pkZﬁcgH‘Úz∫°=Õ≥ŸsäRî¯JaÏéûsƒ≥Ï“<àµ„x√Ô›ìÑ≤´œ®˙c≈ﬁ¢$¯ºOz	|»˝Ü¿ÜSM ˛V+è_1†n!A«'Êßﬂ÷ï≠•îCÉ§π⁄∆°Õß^©	ÕO_íÉ® ˙Z:†ùHËòtñ˚â(îﬂ'…/{H¡6<äL¬P5Õ"ó∑≤Z‚ùWè¶S»(º.ñì∫ìS=Kœ°¨_›Jˇã±‚çt’H¥<pl–a{ö´YKµ’}äôÁÎ;˘d^<„Ñû0.xFdå;p®ÃìE]ä˛∫=yqF˜1Æ}ä2éZœæÂ≈ôöTü”™j.S‹)UNù—ΩêÄÃ&8Éw_È‡ß5¶WÍ)6˚™`åy%S>BerVals°hocspValsÅY◊0Ç”
+ †ÇÃ0Ç»	+0Çπ0Çµ0ÅÈ¢=™™xé˙ˆL˙^j—@MÂTÚÆ20260930220552Z0Åò0Åï0I0	+ ﬂÇ7S^Sÿ3±‡=$5ÒuÊ·
+9=G‹óèØà{MsÕÂÓ§•*•¸ÈpåÚÄ1ÓDdsÄ 20260930220552Z†20261007220551Z°"0 0	+020161002220552Z°#0!0	+0l@mm˙ˇéû8˘”A›åm0	*ÜHÜ˜ ÇÅ @[˘úØﬂDIÜl=Úo—LˆAQ°s£Fÿ9á134‰ó#ïçŸämﬂ§Ñg-f±^ÊZû J=∞|0ü˝ºﬁÄ“ ¸ÎúÔÅ}jÚı!»Ü!—Ñ*ûÎú-˙ë<9πâÈ,Xƒ÷&tGeáâÑP(pÙ⁄1»™)ÖÈ˛¡´ôÍ•ÍÅS
+—Ç÷Xx¸|ö»˜¶ï9¿ÒÒÑz>sãöÄœ-äà€êÒj™ÑWé÷ï¯Æ›®)CÎ`WÂp4‹z¥l£v∫–
+‘^Tµ ;3¥ò‹ÜªÒìåÚ—ZYypD‡àe4Z˝"D-∫V∆EŸ=tÈ∑´„[8~å;3Õª8	0£€Ëπ√|!/eÙ¯o¨†FQÅms˚)	ô£§tä =(çÓsíÆyÒu$ì‡ñPlé⁄ƒ¯No¡√AÒy≈p<Âdπ áë8À†\ÿß¢r+)I)tŸu@2èiÉ~d;ƒe AôÜ˚ÏÑÚ‡ÇöA¿∏nè‘Û+ö
+-IV&|%†Ç10Ç-0Ç)0Ç†ZJ≤?–(∆˛K≥?n=„'∫0	*ÜHÜ˜ 0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0260102201415Z270102201414Z0M10	UUS10U
+SSL Corp1+0)U"SSL.com C2PA ICA R1 OCSP Responder0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ ¢PìAÊJKﬁõ¶ït&X<ÏR¸ªî2Õ√∆Pﬂ–Ωú∆npã#ó◊åÓÃ|VÓgæ˘ö¿í∞Î∫•3ˇmiêÉ/à-Ì∞K],õπ∏e$cÓ∞$`ç
+Ë¯y∆”a5[åóXü≥å\ÿ‰∆¶–C≥ß”TŸlà˜ß∏ƒÿn˝1(ﬁ	.ê'ısŸw¶’Pö ŸºÀ2≈Fπ¸¢UMÓ†õ¨hj¡?8*zÿ”]∫¥≥ÎùU)ÓÏ“7üÆ≈6©ú∞∑ﬁD*ãËPß Äy{%œŸ9ÚûEõw∫x	†¶N{@é1˝Í"háÄƒÇ!‰OZÚÛà§Kâ*~L$&©†ö…ù|ÓkbÖ"2Ó÷‹+“ﬂ÷F4v†Ç(xéæ*›‰÷j*w€tz5'¶á¡∏:SÅ™ö÷+ìØ„õ∑e“&0J•æ ÒãZ4¶°“Ör8X9ƒÏ>2Ñﬂ7y÷0”7xÊËÕíÈn+nÏ0Î28.©<“-Â £Åá0ÅÑ0Uˇ0 0U#0Ä9=G‹óèØà{MsÕÂÓ§•*0	+0 0U%0
++	0U=™™xé˙ˆL˙^j—@MÂTÚÆ0UˇÄ0	*ÜHÜ˜ Ç ªs¶UÑ£hPÎÒ†l◊…)Ñù>®/Ì
+ª†Î´À¡∏Ü∑0%HmÛ·Ω°M(“+e`D‹∂ç´U?◊›Ö˛ó[$,Ï≠KKÙª	˙û∞‡∞∞˝éDr¥èj›cËÎ≤÷‘«ÒÁãﬂﬂlƒ	¢˝=sX¡()¢k`i0);U¥å©§ê©p>nrƒv0iÇO%¥OUŒÈHœ_ãÕVkﬂ‹ûÜ65é¡7ïs∏Ì∂®DæˆóﬁIºè°>r'–=!|R\P©«‹©˚˜m∞*&†îﬂdÖåß=ä:1të!·ÏJﬂÖhŒa©§k23”hÊ…ø≥¸ˇïÒ◊¬eJlNG˛®`îwhAŒN(D•∆òá®5Úéf™$Ωj¡Æ kﬁt£w&eß•¬(%˝>©ÂIπˇthrGP˚tö"hÖåøÉ úŸ„m¢<\«N•v“ˇ¬™≈Æ¥¸*Bl'®¥÷9ÀôXÀ√±¸6Ë5‘À^…òòŒËÇãÌXa∫aë—©z…>X‡¸îHLtÊœ‘|≥ÚË#KË0hª'Ïπˆ	∂ÌyìÂ
+Çµ«Á.∆Ökì•AY)î∫X”oñMüQ3ë?¿∏Pœµ∫`àÈ7
+Lñü#x⁄¡ é≈ñ>l˙_ 7Vﬂ	!òíy˜¿ø„Œíß´,W=A‘â‡?cpadY&v                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      ˆY Ê}¶ÛQK…¥¢Ù´#¶»/m∑™àê·g∆{D˚|¨›=õbÚìyÏ|–A6fõãˇ€˙„˜0¨A≠©4Ç¬$
+Ñ√Ìu¿?z‹®›˝p¸¯\ü¨‹‰£≥*ºØ®ﬁ˙EÖ√r›≠≥6¥>+˝Q%cÈ˘¯Ù$-™˝}Å–¢§¬”|ﬂ%N>E·€:√X‰E‚/IA™>∂∆<<@u√¡$ıkÃ‡µÁO1Ó;§¡ëÄ\ÆCF`Ÿ˛L˛€Õ4…[I9sø¯⁄Mß&I8aåÅé JVŸÆ¨ew÷áÚyˆÄÙ¨+–Î—®(	1äJD-[
+endstream
+endobj
+30 0 obj
+<< /AFRelationship /C2PA_Manifest /Desc (Content Credentials) /F (Content Credentials) /EF << /F 29 0 R >> /Subtype (application/c2pa) /Type /Filespec /UF (Content Credentials) >>
+endobj
+xref
+3 1
+0000025263 00001 n 
+29 2
+0000025398 00000 n 
+0000049781 00000 n 
+trailer
+<< /Size 31 /Root 3 1 R /Prev 24604 >>
+startxref
+49977
+%%EOF
